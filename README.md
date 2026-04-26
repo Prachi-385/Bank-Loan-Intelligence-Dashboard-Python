@@ -1,20 +1,17 @@
-Bank Loan Intelligence Dashboard
+# Bank Loan Intelligence Dashboard
 
-Finance Analytics Project | Python • SQL • Pandas • Matplotlib/Seaborn
-
+- Finance Analytics Project | Python • SQL • Pandas • Matplotlib/Seaborn
 - A data-driven analytics solution built using Python to evaluate loan performance, borrower behavior, and risk segmentation through exploratory analysis and visual insights.
 
-Project Overview
+### Project Overview
 
 - This project analyzes banking loan data to identify high-risk borrowers, track repayment trends, and measure lending performance. Python-based analysis enables deeper insights through data manipulation, statistical evaluation, and visualization.
 
-Key Features
+### Key Features
 
-- Data Cleaning & Processing:
+#### Data Cleaning & Processing: Cleaned and transformed raw loan data using Pandas (handling missing values, outliers, and data types)
 
-- Cleaned and transformed raw loan data using Pandas (handling missing values, outliers, and data types)
-
-KPI Development (Python):
+#### KPI Development (Python):
 
 - Total Loan Applications
 - Total Funded Amount
@@ -23,24 +20,24 @@ KPI Development (Python):
 - MTD/YTD Performance
 - Good vs Bad Loan Classification
 
-Exploratory Data Analysis (EDA):
+#### Exploratory Data Analysis (EDA):
 
-Analyzed borrower demographics, loan purpose, and repayment patterns
-Identified high-risk segments using statistical summaries and correlations
+- Analyzed borrower demographics, loan purpose, and repayment patterns
+- Identified high-risk segments using statistical summaries and correlations
 
-Data Visualization:
-
+#### Data Visualization:
 Built visual insights using Matplotlib and Seaborn (loan status, repayment trends, risk distribution)
 
-SQL Validation:
+#### SQL Validation:
+Cross-validated KPIs and aggregations using SQL queries to ensure data accuracy
 
-- Cross-validated KPIs and aggregations using SQL queries to ensure data accuracy
-Tech Stack
-Python (Pandas, NumPy)
-Matplotlib, Seaborn
-SQL
-Jupyter Notebook
-Project Structure
+#### Tech Stack
+- Python (Pandas, NumPy)
+- Matplotlib, Seaborn
+- SQL
+- Jupyter Notebook
+
+### Project Structure
 
 📁 Bank Loan Intelligence Dashboard
 ├── 📊 Jupyter Notebook (.ipynb)
@@ -48,15 +45,15 @@ Project Structure
 ├── 🧮 SQL Validation Queries
 └── 📄 README.md
 
-Key Insights
+### Key Insights
 - Identified high-risk borrower segments based on repayment behavior
 - Highlighted key factors influencing loan defaults (income, purpose, interest rate)
 - Improved visibility into loan performance using structured analysis
 
-Why This Project?
+### Why This Project?
 This project demonstrates practical finance analytics using Python:
-✔ Data cleaning & transformation
-✔ Exploratory data analysis
-✔ Statistical insights
-✔ Data visualization
-✔ SQL-based validation
+- Data cleaning & transformation
+- Exploratory data analysis
+- Statistical insights
+- Data visualization
+- SQL-based validation
